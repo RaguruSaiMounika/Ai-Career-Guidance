@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Career Guidance — Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER / BRAND -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AI Career Guidance home">
+      <span class="brand-mark" aria-hidden="true">🤖</span>
+      <span class="brand-name">AI Career Guidance</span>
+    </a>
+  </header>
+
+  <!-- MAIN: login card -->
+  <main class="main">
+    <section class="login-card card" aria-labelledby="loginTitle">
+      <h1 id="loginTitle">Welcome back</h1>
+      <p class="lead">Sign in to continue your career journey</p>
+
+      <form id="loginForm" autocomplete="on">
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input id="email" name="email"
+               type="email"
+               placeholder="you@example.com"
+               required
+               aria-required="true" />
+
+        <!-- Password -->
+        <label for="password">Password</label>
+        <input id="password" name="password"
+               type="password"
+               placeholder="At least 6 characters"
+               minlength="6"
+               required
+               aria-required="true" />
+
+        <!-- Actions -->
+        <div class="actions">
+          <button class="btn primary" type="submit">Login</button>
+          <a class="btn link" href="profile.html">New user? Sign up</a>
+        </div>
+
+        <p class="muted small"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <small>&copy; 2025 AI Career Guidance</small>
+  </footer>
+
+  <!-- External JS (create js/script.js). Remove if you must not use <script> tags -->
+  <script src="script.js" defer></script>
+</body>
+</html>
